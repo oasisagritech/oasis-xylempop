@@ -94,3 +94,7 @@ The first draft of the filter (fourth order, 80 kHz, 250 kS/s) passed about 1.7%
 ## License
 
 Software: MIT (`LICENSE`). Hardware design: CERN-OHL-P-2.0 (`LICENSE-HARDWARE.txt`). Documentation and data: CC BY 4.0 (`LICENSE-DOCS.txt`).
+
+## 3D-printable parts
+
+OpenSCAD source and STL files are in [`hardware/3d/`](hardware/3d/). [Turn them in 3D](https://oasisagritech.org/designs/xylempop/). CAD only: not yet sliced, printed or fit-checked.
