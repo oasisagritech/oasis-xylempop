@@ -91,6 +91,9 @@ The first draft of the filter (fourth order, 80 kHz, 250 kS/s) passed about 1.7%
 4. Lamacque L, Sabin F, Améglio T, Herbette S, Charrier G (2022). Detection of acoustic events in lavender for measuring xylem vulnerability to embolism and cellular damage. *Journal of Experimental Botany*. https://doi.org/10.1093/jxb/erac061
 5. Oletic D, Rosner S, Zovko M, Bilas V (2020). Time-frequency features of grapevine’s xylem acoustic emissions for detection of drought stress. *Computers and Electronics in Agriculture*. https://doi.org/10.1016/j.compag.2020.105797
 
+## Cite
+Haddad H. (2026). XylemPop v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200721
+
 ## License
 
 Software: MIT (`LICENSE`). Hardware design: CERN-OHL-P-2.0 (`LICENSE-HARDWARE.txt`). Documentation and data: CC BY 4.0 (`LICENSE-DOCS.txt`).
