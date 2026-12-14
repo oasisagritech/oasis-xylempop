@@ -1,0 +1,11 @@
+variant,ref,part,spec,qty,unit_usd_low,unit_usd_high,source
+node,U1,Logger,ESP32-S3 DevKitC-1,1,8,8,Choose a board with the named pins exposed
+node,SD1,Storage,3.3 V SPI microSD socket and 16 GB FAT32 card,1,5,5,Use a non-level-shifting socket
+node,RTC1,Clock,DS3231 and matching backup cell,1,3,3,3.3 V pull-ups; use a non-charging holder for a primary cell
+node,BOX1,Housing,"Shaded gasketed box with glands, wire, connectors and passives",1,5,5,Local electrical supplier; check sealing after drilling
+node,PSU1,Power,Regulated 5 V USB battery pack and lead,1,7,7,Check run time and always-on output under the real load
+node,S1,Pickup,Contact PZT element with a supplier response curve through 200 kHz,1,18,18,Ultrasonic NDT or piezo supplier; a narrow 40 kHz resonator changes the measurement
+node,A1,Analog board,OPA4354 quad and OPA2354 dual with RC network and protection diodes,1,12,12,Small ICs on adapters; use a ground plane
+node,C1,Clamp,"Padded spring clamp, coupling gel, shielded lead",1,5,5,Hardware and ultrasound suppliers
+node,U2,Sampler,Raspberry Pi Pico (RP2040),1,5,5,Standard Pico
+node,S2,Weather board,3.3 V BME280,1,5,5,Check the humidity channel is present
