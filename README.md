@@ -1,9 +1,10 @@
 # XylemPop · Acoustic Drought & Cavitation Monitor
 
-**Software prototype (TRL 3)** · Two-processor acoustic logger. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
+**Concept (TRL 2)** · Two-processor acoustic logger: software checked on synthetic data only ([checks and limits](SOFTWARE-EVIDENCE.md)). No physical build, real data or field trial yet.
 
-Crops & Water · Plant Bio-Signals & Physiology
+Crops & Water · Plant Bio-Signals & Physiology · Concept
 
+Stage: Concept (TRL 2). Literature basis, parts list and test protocol published; next milestone is a bench build.
 
 A contact pickup counts short ultrasonic bursts in a branch during drying. The field test compares bursts with a sap flow index, soil water and independent measurements of hydraulic function.
 
