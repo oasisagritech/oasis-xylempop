@@ -1,8 +1,9 @@
 # XylemPop · Acoustic Drought & Cavitation Monitor
 
-Crops & Water · Plant Bio-Signals & Physiology · Concept
+**Software prototype (TRL 3)** · Two-processor acoustic logger. [Synthetic checks and limits](SOFTWARE-EVIDENCE.md). Hardware and field performance remain unverified.
 
-Stage: Concept (TRL 2). Literature basis, parts list and test protocol published; next milestone is a bench build.
+Crops & Water · Plant Bio-Signals & Physiology
+
 
 A contact pickup counts short ultrasonic bursts in a branch during drying. The field test compares bursts with a sap flow index, soil water and independent measurements of hydraulic function.
 
@@ -92,7 +93,7 @@ The first draft of the filter (fourth order, 80 kHz, 250 kS/s) passed about 1.7%
 5. Oletic D, Rosner S, Zovko M, Bilas V (2020). Time-frequency features of grapevine’s xylem acoustic emissions for detection of drought stress. *Computers and Electronics in Agriculture*. https://doi.org/10.1016/j.compag.2020.105797
 
 ## Cite
-Haddad H. (2026). XylemPop v0.1.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200721
+Haddad H. (2026). XylemPop v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200721
 
 ## License
 

@@ -2,16 +2,18 @@
 cff-version: 1.2.0
 message: If you use this work, please cite it as below.
 type: software
-title: 'XylemPop: ultrasonic emission counting on drying branches, concept design'
-abstract: 'A contact piezoelectric pickup, anti-alias filter and two microcontrollers that count ultrasonic
-  bursts in a branch during drying, with a parts list, starter firmware and a bench and field protocol.
-  Concept: nothing has been built or measured.'
+title: 'XylemPop: ultrasonic emission counting on drying branches'
+abstract: XylemPop software prototype for two-processor acoustic logger. The host ran the Pico and ESP
+  sketches together. Three artificial spikes formed two events. Clipping and FIFO loss produced distinct
+  flags. The desktop build runs the actual setup and loop functions with synthetic peripheral responses
+  and a virtual clock. Hardware throughput, analog behavior and board toolchain compatibility remain unverified.
+  Physical calibration and field validation are pending.
 authors:
 - given-names: Hicham
   family-names: Haddad
   affiliation: Oasis Agritech
   orcid: https://orcid.org/0009-0006-3958-1190
-version: 0.1.0
+version: 0.2.0
 license: MIT
 repository-code: https://github.com/oasisagritech/oasis-xylempop
 url: https://oasisagritech.org/products/xylempop/

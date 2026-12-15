@@ -1,0 +1,29 @@
+$ python -m pytest -p no:cacheprovider -q -rA
+
+......                                                                   [100%]
+=================================== PASSES ====================================
+__________________________ test_sketches_type_check ___________________________
+---------------------------- Captured stdout call -----------------------------
+pickup.ino OK
+xylempop.ino OK
+_________________________________ test_replay _________________________________
+---------------------------- Captured stdout call -----------------------------
+run.cpp
+
+xylempop: 5 synthetic CSV rows verified from setup() and loop()
+
+=========================== short test summary info ===========================
+PASSED sim/test_firmware.py::test_sketches_type_check
+PASSED sim/test_model.py::test_passband_is_flat
+PASSED sim/test_model.py::test_corner_near_150_khz
+PASSED sim/test_model.py::test_alias_to_40_khz_below_one_percent
+PASSED sim/test_model.py::test_first_draft_failed_its_own_criterion
+PASSED sim/test_replay.py::test_replay
+6 passed in 11.25s
+
+$ python sim/host/replay.py ../../evidence/xylempop
+
+run.cpp
+xylempop: 5 synthetic CSV rows verified from setup() and loop()
+
+Result: 6 passed
