@@ -1,0 +1,42 @@
+{
+  "box-base": {
+    "volume": 60366.3,
+    "bed_area": 10067.3,
+    "overhang": 224.8,
+    "size": [
+      129.8,
+      94.8,
+      34.4
+    ]
+  },
+  "box-lid": {
+    "volume": 25880.5,
+    "bed_area": 10041.0,
+    "overhang": 0.0,
+    "size": [
+      129.8,
+      94.8,
+      5.35
+    ]
+  },
+  "jaw-sensor": {
+    "volume": 19664.5,
+    "bed_area": 1670.5,
+    "overhang": 73.0,
+    "size": [
+      56.0,
+      34.0,
+      16.0
+    ]
+  },
+  "jaw-back": {
+    "volume": 21443.4,
+    "bed_area": 1690.1,
+    "overhang": 56.0,
+    "size": [
+      56.0,
+      34.0,
+      16.0
+    ]
+  }
+}
