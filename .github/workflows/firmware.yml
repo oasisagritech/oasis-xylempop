@@ -1,0 +1,21 @@
+name: Firmware
+on: [push, pull_request]
+env:
+  ARDUINO_BOARD_MANAGER_ADDITIONAL_URLS: "https://espressif.github.io/arduino-esp32/package_esp32_index.json https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json"
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - run: arduino-cli core update-index
+      - run: arduino-cli core install esp32:esp32@4.0.0
+      - run: arduino-cli core install rp2040:rp2040@6.5.0
+      - run: arduino-cli lib install RTClib "Adafruit BME280 Library"
+      - run: arduino-cli compile --fqbn esp32:esp32:esp32s3 firmware/xylempop
+      - run: arduino-cli compile --fqbn rp2040:rp2040:rpipico --output-dir sim/board/build firmware/pickup
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci && npm test
+        working-directory: sim/board
