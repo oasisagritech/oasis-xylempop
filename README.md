@@ -76,7 +76,7 @@ Coupling changes with growth. A threshold misses weak events and counts ringing 
 
 - `BOM.csv`: parts with planning prices in USD
 - `hardware/wiring.md`: connections
-- `firmware/`: starter sketches, type-checked only, never run on hardware
+- `firmware/`: starter sketches, compiled on GitHub at every change; the Pico program also runs on a virtual board; never run on hardware
 - `protocol/validation.md`: bench and field tests, with pass criteria
 - `sim/`: arithmetic model checks and a firmware type check (`python -m pytest -q sim`)
 - `sample_data/schema.csv`: column header only; no observations exist
