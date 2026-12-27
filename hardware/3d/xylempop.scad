@@ -61,11 +61,11 @@ module jaw(piezo=true) {
   }
 }
 
-if (part == "box-base") logger_base();
-if (part == "box-lid") logger_lid();
-if (part == "jaw-sensor") jaw(true);
-if (part == "jaw-back") jaw(false);
-if (part == "all") {
+mat_scale() if (part == "box-base") logger_base();
+mat_scale() if (part == "box-lid") logger_lid();
+mat_scale() if (part == "jaw-sensor") jaw(true);
+mat_scale() if (part == "jaw-back") jaw(false);
+mat_scale() if (part == "all") {
   translate([0, 0, 0]) logger_base();
   translate([0, 95, 0]) logger_lid();
   translate([140, 0, 0]) jaw(true);

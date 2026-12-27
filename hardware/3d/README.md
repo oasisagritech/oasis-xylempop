@@ -16,6 +16,12 @@ Source: `xylempop.scad` (OpenSCAD 2021.01 or later). Board and sensor sizes are 
 
 **Revision 3 (2026-12-18).** Logger box: the lid-post ears now end in a 55-degree corbel instead of running to the bed, with the shared revision 3 soft edges (rbox_soft, post_ear); lid softened. Jaws: the top lands slope away from the unchanged groove lips, two teardrop channels run through the body, rounded corners and softened band hooks. Hole sizes and positions, seats, fits and overall sizes are unchanged (checked with `parts_check.json` and the shared checker); about 10% less plastic overall. Status is unchanged: CAD only, not sliced or printed.
 
+## Printing
+
+- Stage 1, bench and demo: PLA+, indoors only. It softens at about 55–60 °C: never outdoors or in a barn, and never left in a parked vehicle or closed trunk in a warm climate.
+- Stage 2, field trial, once the geometry is settled: ASA for sun and barns, or PETG for shade. Set `material_profile` to `ASA_FIELD` or `PETG_FIELD` and export again; the STL files are `PLA_BENCH`.
+- Guide: https://oasisagritech.org/designs/print-guide/
+
 3D view: https://oasisagritech.org/designs/xylempop/
 
 Licence: CERN-OHL-P-2.0 (hardware).
