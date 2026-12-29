@@ -98,7 +98,7 @@ The first draft of the filter (fourth order, 80 kHz, 250 kS/s) passed about 1.7%
 The Pico program also runs, compiled and unchanged, on a [virtual Pico](sim/board) with modelled stem clicks. It keeps all 62,500 samples, counts five clicks as five, and reports an overloaded amplifier.
 
 ## Cite
-Haddad H. (2026). XylemPop v0.2.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200721
+Haddad H. (2026). XylemPop v0.3.0 [Software]. Oasis Agritech. https://doi.org/10.5281/zenodo.25200721
 
 ## Use of AI
 
